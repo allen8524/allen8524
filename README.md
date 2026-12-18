@@ -8,6 +8,10 @@
 인덕대 컴소과에서 백엔드를 전공하고 있어요.<br />
 데이터와 상태가 유기적으로 움직이는 서비스를 만들고 기록해요.
 
+### 📜 자격
+
+- 정보처리산업기사 합격 (한국산업인력공단, 2026.12.18)
+
 ### 🧩 Featured Projects
 
 - **[CineFlow](https://github.com/allen8524/cineflow-spring-boot)** — 영화 예매·운영 서비스 Spring Boot 사이트 · [상세 보기](https://allen8524.github.io/#/projects/cineflow)
